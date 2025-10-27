@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    text-align: center;
+    padding: 50px;
+    background-color: rgb(175, 74, 40);
+    font-size: 45px;
+    
+}
+#green{
+    color: green;
+    text-align: center;
+    font-size: 25px;
+}
+#yelow{
+    background-color: rgb(255, 194, 109);
+}
+.qorichniviy{
+    color: brown;
+}
